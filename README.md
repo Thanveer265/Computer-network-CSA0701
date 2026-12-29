@@ -9,8 +9,8 @@ Design and evaluation of a multi-block university campus network in Chennai.
 
 | Item | Details |
 |---|---|
-| Name | `<Your Name>` |
-| Register Number | `<Register Number>` |
+| Name | `Thanveer T` |
+| Register Number | `192424107` |
 | Operating System | `<OS and version>` |
 | Python Version | `<run: python --version>` |
 | Cisco Packet Tracer Version | `<version>` |
